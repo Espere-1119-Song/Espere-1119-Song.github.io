@@ -5,7 +5,7 @@
    "href": "/blog/video-index/",
    "title": "Video-Index",
    "desc": "Which video benchmarks still test watching, and the 840 items that do",
-   "views": 2420
+   "views": 2490
   },
   {
    "href": "/projects/interactionbench/",
@@ -17,7 +17,7 @@
    "href": "/VideoNSA-web/",
    "title": "VideoNSA",
    "desc": "Learned native sparse attention that scales to long video",
-   "views": 920
+   "views": 870
   },
   {
    "href": "/Video-MMLU-web/",
