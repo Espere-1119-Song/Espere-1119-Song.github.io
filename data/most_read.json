@@ -5,13 +5,13 @@
    "href": "/blog/video-index/",
    "title": "Video-Index",
    "desc": "Which video benchmarks still test watching, and the 840 items that do",
-   "views": 2740
+   "views": 2640
   },
   {
    "href": "/projects/interactionbench/",
    "title": "InteractionBench",
    "desc": "Demo and leaderboard for real-time interaction on streaming video",
-   "views": 1150
+   "views": 1190
   },
   {
    "href": "/VideoNSA-web/",
@@ -29,7 +29,7 @@
    "href": "/blog/phd-application/",
    "title": "CS Ph.D. Application",
    "desc": "Notes and materials from my 2026 Fall application",
-   "views": 480
+   "views": 490
   }
  ]
 }
